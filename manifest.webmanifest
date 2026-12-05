@@ -1,0 +1,22 @@
+{
+  "id": "./",
+  "name": "课题组管理 Lab Hub",
+  "short_name": "Lab Hub",
+  "description": "课题组日常管理：成员、组会、周报、技能与仪器授权、库存与采购、经费。数据存在你自己的电脑上。 Run a research group: people, meetings, reports, skills and instrument sign-off, stock, orders and grants. Your data stays on your own machine.",
+  "lang": "zh-CN",
+  "dir": "auto",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "display_override": ["window-controls-overlay", "standalone", "browser"],
+  "orientation": "any",
+  "background_color": "#F6F6F3",
+  "theme_color": "#1F5F8B",
+  "categories": ["productivity", "education", "utilities"],
+  "icons": [
+    { "src": "./favicon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" },
+    { "src": "./icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "./icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "./icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}

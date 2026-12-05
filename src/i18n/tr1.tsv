@@ -1,0 +1,320 @@
+0	Lab Hub
+1	-
+2	-
+3	This page needs JavaScript
+4	to work.
+5	-
+6	Proposal
+7	Mid-term
+8	Final
+9	Graduation or submission
+10	Student
+11	Postdoc
+12	Undergraduate
+13	Visiting scholar
+14	Read and confirm the lab handbook
+15	Complete lab safety training
+16	Instrument training and authorization
+17	-
+18	Agree on how often to have one-on-one meetings
+19	Understand the authorship and data management rules
+20	Hand over raw data and lab notebooks
+21	Write a project status document (project, sample locations, data locations)
+22	-
+23	-
+24	Hand over reagents and samples
+25	Confirm authorship on papers and arrangements for unfinished manuscripts
+26	Return keys, access cards and instrument permissions
+27	Leave new contact details
+28	Instruments
+29	Methods
+30	Safety & compliance
+31	Not trained
+32	Shown
+33	Independent
+34	Can teach
+35	Shown
+36	Indep.
+37	Teach
+38	No refresher needed
+39	Every
+40	months
+41	Yearly
+42	years
+43	Biosafety cabinet
+44	Autoclave
+45	Centrifuges and ultracentrifuge
+46	Flow cytometer
+47	Confocal microscope
+48	Real-time
+49	machine
+50	Cell culture
+51	Animal procedures
+52	Lab safety and biosafety
+53	Chemicals and hazardous waste
+54	Animal research ethics training
+55	How did last year's goals go
+56	Outputs (papers, talks, patents, awards, etc.)
+57	Strengths, and where to improve
+58	Goals for next year
+59	Training and career development plan
+60	Support I will provide (funding, equipment, collaborations, references, etc.)
+61	Reagents
+62	Antibodies
+63	Consumables
+64	Samples & cells
+65	Plasmids & strains
+66	Other
+67	To order
+68	Ordered
+69	Arrived
+70	Sun
+71	Mon
+72	Tue
+73	Wed
+74	Thu
+75	Fri
+76	Sat
+77	Month
+78	Day
+79	-
+80	-
+81	Papers
+82	Ideas
+83	Writing
+84	Submitted
+85	Revision or accepted
+86	Grants
+87	Drafting
+88	Submitted
+89	Under review
+90	Outcome
+91	To do
+92	In progress
+93	Done
+94	-
+95	-
+96	-
+97	-
+98	Not done
+99	Done
+100	Agreed for
+101	Due
+102	-
+103	-
+104	Daily auto
+105	Manual backup
+106	Before import
+107	Before loading demo
+108	Before clearing
+109	Before restore
+110	Before deleting member
+111	Automatic backups
+112	The first time you open the app each day, a snapshot is saved in this browser; the most recent
+113	are kept. A snapshot is also saved before any import, clear, demo load, member deletion or restore. Snapshots are independent of the data file: if the data file is damaged or deleted you can recover from here. Clearing browser data removes snapshots too, so still export a backup now and then.
+114	Back up now
+115	This browser can't store snapshots (possibly private mode). Please use “Export full backup”.
+116	Loading
+117	No snapshots yet.
+118	members
+119	Download
+120	Restore this one
+121	Saved to
+122	Saving
+123	Reconnect the data file
+124	Saving to file failed — click for details
+125	This browser can't save to a file directly
+126	Browser only — click to connect a file
+127	Syncing to student portal
+128	Student portal sync failed
+129	Student portal
+130	synced
+131	The data file can't be read; it may be damaged. A cached copy is still in the browser — you can recreate the data file in Settings
+132	The data file can't be found; it may have been moved or deleted. You can recreate or open a data file in Settings
+133	Lab data
+134	-
+135	Lin Xiao
+136	Stability of perovskite thin films
+137	Finish proposal report
+138	Set up stability testing workflow
+139	Finish annealing temperature gradient experiment
+140	Confirm reproducibility of crystallinity
+141	Finish mid-term report
+142	batches of films
+143	characterization and organized the stability data.
+144	Crystallinity differs a lot between two batches at the same temperature.
+145	Repeat the
+146	group to
+147	batches.
+148	Finished sample preparation for the gradient experiment.
+149	Do
+150	and
+151	characterization.
+152	Get the repeat annealing experiment up to
+153	batches
+154	Organize the raw stability data and send it to the PI
+155	Chen Yu
+156	Batch-correction methods for single-cell data
+157	Finish the methods section
+158	Finish benchmark evaluation
+159	Submit
+160	Revision
+161	Added two control analyses and revised the methods section.
+162	The third control requested by reviewers needs a new dataset.
+163	Finished a first draft of the response to reviewers.
+164	Wang Rui
+165	Screening crystal growth conditions for proteins
+166	Finish literature review
+167	Screened
+168	crystallization conditions, of which
+169	gave microcrystals.
+170	Optimize the
+171	conditions with microcrystals.
+172	Zhao Min
+173	Extrapolation error of machine-learning force fields
+174	Build baseline model
+175	Finish high-temperature error test
+176	Expand training set
+177	Finished the error test of the force field in the high-temperature range.
+178	The training set covers the high-temperature region poorly.
+179	Add high-temperature configurations and retrain.
+180	Sun Hao
+181	Electrolyte additives for lithium batteries
+182	Finish additive screening
+183	Finish cycling tests
+184	Finish first draft of the paper
+185	Finished the second round of cycling tests.
+186	Organizing the cycling data.
+187	Zhou Qi
+188	Surface modification of photocatalysts
+189	Finish modification protocol
+190	Finish activity tests
+191	Finish mechanism study
+192	Finished photocatalytic activity tests of the modified samples.
+193	Couldn't get an instrument slot; delayed by two days.
+194	Finished degradation curve measurements.
+195	Wu Di
+196	Microfluidic chip design
+197	Finish first design
+198	Prototyping
+199	Finished the mask design for the second chip version.
+200	Contacting the fab to prototype the first version.
+201	Zheng Ran
+202	Detecting microplastics in soil samples
+203	Establish detection method
+204	Collect samples
+205	Finished optimizing the detection method.
+206	Collected the first batch of soil samples.
+207	He Lei
+208	Transfer and characterization of 2D materials
+209	Learn the transfer method
+210	Tried two transfer methods.
+211	A lot of glue residue during transfer.
+212	Try dry transfer.
+213	Liu Yang
+214	Controlled synthesis of nanoparticles
+215	Cleanliness assessment of dry-transferred 2D materials
+216	Run a pilot experiment first
+217	Photocatalytic degradation of soil microplastics
+218	Zhou Qi, Zheng Ran
+219	Joint work between the two
+220	Stability of perovskite films vs. annealing temperature
+221	Discussion section still to write
+222	First draft about 60% written
+223	Analysis pipeline for neuronal imaging data
+224	Feng Yue
+225	Submitted, awaiting review
+226	Benchmark of single-cell batch-correction methods
+227	Reviewers asked for additional controls
+228	Direction for the next round of grants
+229	Me
+230	Discuss with collaborators first
+231	General Program grant application
+232	Drafting
+233	Review: methods for assessing perovskite stability
+234	Fill in the literature for section 3 and finish its first draft.
+235	Draft outline
+236	Organize reference table
+237	Finish first draft
+238	Finished section 2; section 3 still needs two references.
+239	Joint characterization project
+240	Collaborator
+241	Lab Hub
+242	Send the samples next week.
+243	Sign collaboration agreement
+244	Ship samples
+245	Get the characterization data
+246	Discussed the timing of the mid-term report and the sample volume for repeat experiments.
+247	Give a conclusion on crystallinity reproducibility by the end of the month.
+248	Revision strategy, and whether to add a new dataset.
+249	Reply to the comments we can answer first; discuss the new dataset next week.
+250	Lab shared drive
+251	Stability data
+252	Sample cabinet
+253	shelf, IDs
+254	to
+255	Proposal passed smoothly; the stability testing workflow is in place.
+256	Group meeting presentations
+257	times.
+258	Lab records are solid; reproducibility awareness needs strengthening — repeat before drawing conclusions.
+259	Finish the mid-term report; make the crystallinity reproducibility conclusion solid; submit a first draft of the first paper.
+260	Learn statistical methods (design of replicate experiments); present a poster at a conference.
+261	Fund one outsourced characterization; introduce the contact at
+262	's collaborator.
+263	Methods section done; benchmark evaluation finished on schedule.
+264	Paper submitted.
+265	Very independent; needs to raise blockers earlier.
+266	Revised and accepted; starting on the thesis.
+267	Practice English writing and replying to reviewers.
+268	Coordinate computing resources.
+269	Help her contact
+270	's contact person
+271	Repeat experiment
+272	batches — send me the results
+273	Read the revised proposal report and give feedback
+274	Read the responses to reviewers and suggest edits
+275	Recommend a methods review
+276	Load
+277	tubes
+278	Training and practice
+279	Imaging of fixed samples
+280	General Program (demo)
+281	Demo funder
+282	Collaboration funding (demo)
+283	Fetal bovine serum
+284	bottle
+285	freezer
+286	Shelf
+287	-
+288	Cold room
+289	rack
+290	Anti
+291	antibody box
+292	tips
+293	box
+294	Consumables cabinet
+295	centrifuge tubes
+296	pack
+297	cells
+298	Liquid nitrogen tank
+299	rack
+300	plasmid
+301	medium
+302	Demo supplier
+303	Expectations: submit a weekly report; raise blockers early.
+304	Authorship: ordered by actual contribution; all authors confirm before submission.
+305	Data: raw data on the shared drive, notebook IDs registered, handed over before leaving.
+306	(This is sample content — please replace with your own rules.)
+307	sample preparation for thin films
+308	preparation
+309	Shared drive
+310	Glovebox usage rules
+311	Environment and safety
+312	Lab safety notes
+313	Folder at the door — required reading on day one
+314	Common procedures
+315	Instrument booking procedure
+316	-
+317	Click again to confirm
+318	Delete:
+319	Delete

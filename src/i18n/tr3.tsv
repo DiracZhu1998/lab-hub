@@ -1,0 +1,308 @@
+640	Mark as arrived
+641	Stocked
+642	Add to stock
+643	Requested by
+644	Amount
+645	Funding source
+646	No funding
+647	From “To order” to “Ordered” to “Arrived”. Orders linked to a grant count toward that grant once ordered or arrived; after arrival you can stock them with one click. Amounts use the same unit as the Funds page.
+648	New order
+649	Item
+650	Vendor
+651	Myself
+652	Add to “To order”
+653	orders
+654	Order status by grant
+655	Orders logged
+656	Spent (manual)
+657	Budget not set
+658	days left to expiry
+659	Stock nearing expiry
+660	Waiting to be ordered
+661	hours
+662	(removed member)
+663	Export usage log (
+664	No instruments yet. In “Settings
+665	Skills and instruments list”, add entries with category “Instruments” and you can book them here.
+666	A booking doubles as a usage log: past bookings count as usage. Overlapping times are blocked; if someone isn't yet confirmed for independent use, the booking is flagged “Needs supervision”.
+667	Free
+668	Needs supervision
+669	Book “
+670	Who
+671	Start
+672	Purpose (optional)
+673	e.g. loading
+674	Book
+675	No current members yet.
+676	Last
+677	days of usage
+678	Total
+679	No usage records for this instrument in the last
+680	days.
+681	-
+682	Manage skills list
+683	Each cell is that member's authorization level for the skill: Shown (has seen it, done it under supervision), Independent (can do it alone), Teach (can teach others). Click a cell to change it; the confirmation date and who confirmed go on the member's page.
+684	No skills list yet. Add one in Settings first.
+685	Skill
+686	Can work independently
+687	Confirmed on
+688	Refresher due
+689	people
+690	Only
+691	“Can work independently” counts the Independent and Teach levels. For skills only
+692	person knows, consider arranging training so there's no gap if that person leaves.
+693	Delete option:
+694	No options yet
+695	Add an option
+696	Skills and instruments list
+697	Maintain the lab's instruments, methods and safety training here. Each item can have a refresher interval (e.g. biosafety training yearly); it appears in the reminders on the Members page
+698	days before it's due. Renaming keeps existing authorization records; the “Safety & compliance” category only has Not done and Done.
+699	No entries yet.
+700	Category:
+701	Refresher interval:
+702	Add, e.g. protein purification system
+703	New skill name
+704	New skill category
+705	New skill refresher interval
+706	Data file
+707	Status:
+708	Your data lives in a
+709	file on your computer; you choose where, and every change is saved automatically. A cached copy is also kept in the browser. Opening an existing data file replaces the data currently in the browser with the file's contents.
+710	This browser can't save data directly to a file; please use
+711	to open this page. Until then, export backups regularly.
+712	Backup and export
+713	Backup files can be imported back at any time. The member table is
+714	, which
+715	opens directly.
+716	Export full backup (
+717	Export members (
+718	Export skill authorizations (
+719	Export annual reviews (
+720	Export instrument usage (
+721	Export inventory (
+722	Export orders (
+723	Import backup
+724	Importing a backup replaces all current data.
+725	Stage options
+726	Member stages are chosen from here. To rename: add the new name first, then delete the old one; members who already have the old name are unaffected.
+727	Member types
+728	Types available when adding a member.
+729	Onboarding checklist template
+730	When you add a member, their onboarding checklist is generated from this template. You can add or remove items later on their page.
+731	Departure checklist template
+732	Click “Move to
+733	” and the departure checklist is generated from this template.
+734	Demo data and reset
+735	Demo data is for trying out the interface. Clearing deletes all members, boards and projects and cannot be undone — export a backup first.
+736	Load demo data (replaces current data)
+737	Clear all data
+738	Interface preferences, folded cards
+739	-
+740	Meetings and notes
+741	To-dos and milestones
+742	Inventory and orders
+743	My projects
+744	Data location
+745	Sample location
+746	Notebook
+747	One-on-one
+748	(done)
+749	(can teach)
+750	Can work independently:
+751	Nobody can work independently yet
+752	Handbook
+753	Search members, reports, meetings, skills, inventory, library, grants
+754	Search
+755	Search results
+756	Select
+757	Enter to open
+758	Close
+759	separate multiple words with spaces
+760	Type keywords to search members, reports, one-on-ones, notes, to-dos, library, grants, boards and meeting notes at once.
+761	
+762	more — add keywords to narrow down
+763	Nothing found containing “
+764	”.
+765	Student portal (cloud sync)
+766	Wrong key: check that the key here and the PI_KEY in
+767	
+768	match exactly
+769	The cloud returned an error (
+770	Can't reach the cloud: check the address and your network connection
+771	Student links
+772	To open access to students, first connect the cloud in Settings. Students can only see the library page and their own reports and to-dos.
+773	Give each student a personal link and they can see the library and fill in their own reports and to-dos. Only they can see their own content.
+774	Generate student link
+775	Link disabled; it takes effect after the next “Sync student portal”.
+776	Regenerate link
+777	Send this link to them. The link is their identity — remind them not to forward it.
+778	Copy
+779	Last opened:
+780	(as of the last sync)
+781	You can see whether they have opened it after syncing.
+782	Disable link
+783	Replace with a new link
+784	Student portal (cloud)
+785	Students use a personal link to read the library and fill in their own reports and to-dos on a cloud page. Your app remains the master copy; it only exchanges data with the cloud when you click “Sync”. See the accompanying deployment guide for the student portal.
+786	Cloud address (the URL Cloudflare gives you
+787	after deployment)
+788	your-account
+789	PI key (must match
+790	exactly — don't tell students)
+791	Generate a new key
+792	Test connection
+793	Sync now
+794	Auto-sync: sync once when the app opens, then every
+795	minutes while it stays open
+796	Last sync:
+797	Not synced yet
+798	. The key is stored only in this computer's browser; it is not written to the data file or backups.
+799	Please fill in the cloud address and key in Settings first.
+800	Student updates: reports
+801	reports, to-dos
+802	changed.
+803	Synced. Received student report updates
+804	reports, to-do changes
+805	; published the handbook and
+806	resources.
+807	Sync failed:
+808	-
+809	Action failed:
+810	Please fill in the cloud address and key first.
+811	Connected — the cloud and key both work.
+812	Connection failed:
+813	A new key was generated. Copy the key in the input box to
+814	's
+815	PI_KEY (secret variable); both sides must match to connect.
+816	Link generated, syncing to the cloud
+817	Switched to a new link; the old one will stop working shortly, syncing
+818	Disabled, syncing
+819	Link copied; you can send it to
+820	.
+821	Couldn't copy automatically; please copy the selected link manually.
+822	Please copy the selected link manually.
+823	Please enter a name first.
+824	Added
+825	Moved to
+826	; all records are kept.
+827	The departure checklist is below; tick items off one by one.
+828	Restored as current.
+829	Member deleted.
+830	If the cloud has records for them (reports, to-dos, links), they will be removed at the next “Sync student portal”.
+831	Turned into a follow-up, recorded under “I owe” by default; if it's something they need to do, click “Make it the student's”.
+832	Please enter a name first.
+833	Please enter an item first.
+834	Added to “To order”.
+835	From order
+836	Stocked. You can fill in location, expiry and category on the Inventory page.
+837	Funding
+838	Status
+839	Yes
+840	Please pick a date first.
+841	The end time must be later than the start time.
+842	's booking overlaps (
+843	); please choose another time.
+844	Booked. Note:
+845	Not yet confirmed for independent use of “
+846	”; remember to arrange for a trainer to be present.
+847	Booked.
+848	Duration (hours)
+849	User
+850	Purpose
+851	Authorized for independent use at the time
+852	No
+853	Instrument usage log
+854	Please write what was discussed or agreed first.
+855	Meeting recorded.
+856	Please enter the grant name first.
+857	Grant deleted.
+858	Please enter the resource name first.
+859	Please enter the board name first.
+860	Board deleted.
+861	Unspecified
+862	Please enter the project name first.
+863	Project deleted.
+864	The list already has “
+865	”.
+866	Skill deleted; members' corresponding authorization records were deleted too.
+867	Data file created; later changes will be saved to it automatically.
+868	Data file opened; later changes will be saved to it automatically.
+869	Save permission was not granted.
+870	Data file reconnected.
+871	Lab backup
+872	Milestones done
+873	Latest report
+874	Current
+875	Members
+876	Level
+877	Last confirmed
+878	Refresher interval
+879	Refresher due
+880	Backed up.
+881	This snapshot can't be found
+882	Lab snapshot
+883	Restored to the
+884	snapshot. The data before the restore was saved too and can be found here.
+885	Demo data loaded. To start from scratch, clear it in Settings.
+886	All data cleared.
+887	This is not a Lab Hub backup file
+888	Backup imported.
+889	-
+890	Student page
+891	,.;:!?)
+892	Something went wrong
+893	-
+894	-
+895	s
+896	Not saved:
+897	Network is unstable; not saved, will retry shortly
+898	Saved
+899	Typing
+900	Saving
+901	Complete:
+902	Assigned by PI
+903	-
+904	The PI hasn't published a handbook yet.
+905	The PI hasn't published any resources yet.
+906	This week's report
+907	. It saves automatically as you write, and you can edit it any time during this week. Once the week is over it can no longer be edited.
+908	My to-dos
+909	All to-dos done.
+910	No to-dos right now.
+911	Add a to-do for yourself
+912	New to-do
+913	Past weekly reports
+914	Past reports are read-only.
+915	No past reports yet.
+916	Mine
+917	This link doesn't work anymore
+918	The link may have expired or been copied incompletely. Please ask your PI for a new link.
+919	-
+920	Can't open right now
+921	The network may be unstable; please refresh the page later and try again.
+922	-
+923	-
+924	-
+925	-
+926	-
+927	-
+928	-
+929	Content too large
+930	Bad request format
+931	-
+932	Invalid week
+933	Only this week's report can be edited
+934	Content is empty
+935	Too many to-dos
+936	To-do not found
+937	This to-do was assigned by the PI and can't be deleted
+938	Invalid action
+939	-
+940	-
+941	Report entered by the PI
+942	Not bound: please
+943	add one named
+944	binding
+945	PI_KEY is not set yet
+946	Wrong key
+947	Server error

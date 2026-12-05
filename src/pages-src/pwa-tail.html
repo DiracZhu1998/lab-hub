@@ -1,0 +1,71 @@
+<script>
+/* PWA shell: offline cache, update prompt, install prompt.
+   Nothing here reads or writes lab data. */
+(function () {
+  function en() { try { return (localStorage.getItem('labhub.lang') || '') === 'en'; } catch (e) { return false; } }
+  function bar(id, text, label, onClick, onDismiss) {
+    if (document.getElementById(id)) return null;
+    var d = document.createElement('div');
+    d.id = id; d.className = 'pwa-bar'; d.setAttribute('data-i18n-skip', '');
+    var s = document.createElement('span'); s.textContent = text;
+    var ok = document.createElement('button'); ok.type = 'button'; ok.className = 'pri'; ok.textContent = label;
+    var no = document.createElement('button'); no.type = 'button'; no.textContent = en() ? 'Not now' : '以后再说';
+    d.appendChild(s); d.appendChild(no); d.appendChild(ok);
+    ok.addEventListener('click', function () { d.remove(); onClick(); });
+    no.addEventListener('click', function () { d.remove(); if (onDismiss) onDismiss(); });
+    document.body.appendChild(d);
+    return d;
+  }
+
+  /* ---- install prompt (Chrome / Edge) ---- */
+  var deferred = null;
+  window.addEventListener('beforeinstallprompt', function (e) {
+    e.preventDefault();
+    deferred = e;
+    try { if (localStorage.getItem('labhub.pwa.noinstall') === '1') return; } catch (x) { }
+    if (window.matchMedia && window.matchMedia('(display-mode: standalone)').matches) return;
+    setTimeout(function () {
+      if (!deferred) return;
+      bar('pwaIns',
+        en() ? 'Install Lab Hub as an app on this computer?' : '把「课题组管理」装成这台电脑上的应用？',
+        en() ? 'Install' : '安装',
+        function () { var p = deferred; deferred = null; if (p) p.prompt(); },
+        function () { try { localStorage.setItem('labhub.pwa.noinstall', '1'); } catch (x) { } });
+    }, 4000);
+  });
+  window.addEventListener('appinstalled', function () {
+    deferred = null;
+    try { localStorage.setItem('labhub.pwa.noinstall', '1'); } catch (x) { }
+  });
+
+  /* ---- service worker ---- */
+  if (!('serviceWorker' in navigator)) return;
+  if (location.protocol === 'file:') return;
+  var hadController = !!navigator.serviceWorker.controller, reloading = false;
+  navigator.serviceWorker.addEventListener('controllerchange', function () {
+    if (!hadController || reloading) return;
+    reloading = true;
+    location.reload();
+  });
+  function offerUpdate(reg) {
+    bar('pwaUpd',
+      en() ? 'A new version is ready.' : '有新版本了。',
+      en() ? 'Reload' : '刷新',
+      function () {
+        if (reg.waiting) reg.waiting.postMessage('labhub:skip-waiting');
+        else location.reload();
+      });
+  }
+  navigator.serviceWorker.register('./sw.js').then(function (reg) {
+    if (reg.waiting && navigator.serviceWorker.controller) offerUpdate(reg);
+    reg.addEventListener('updatefound', function () {
+      var nw = reg.installing;
+      if (!nw) return;
+      nw.addEventListener('statechange', function () {
+        if (nw.state === 'installed' && navigator.serviceWorker.controller) offerUpdate(reg);
+      });
+    });
+    setInterval(function () { reg.update().catch(function () { }); }, 60 * 60 * 1000);
+  }).catch(function () { });
+})();
+</script>

@@ -1,0 +1,320 @@
+320	Skills
+321	Instrument booking
+322	Inventory
+323	Orders
+324	Members
+325	Meeting
+326	Boards
+327	Library
+328	Lab
+329	My work
+330	Settings
+331	Members,
+332	people have updates
+333	Search (shortcut / or Ctrl+K)
+334	or
+335	)
+336	Shortcut:
+337	Search
+338	Your data currently lives only in this browser. Once you create a data file, every change is saved to your computer automatically.
+339	Create data file
+340	Open existing data file
+341	One click is needed to keep saving to the data file.
+342	Reconnect
+343	Data file problem:
+344	. Your data is still in the browser; export a backup first.
+345	Retry
+346	Go to Settings
+347	This browser can't save directly to a file. Please use
+348	to open this, or export backups regularly in Settings.
+349	Got it
+350	Milestone
+351	:
+352	Refresher
+353	I owe
+354	Students owe
+355	Annual review
+356	Expiry
+357	Grant ends
+358	Report due
+359	Today
+360	Overdue
+361	days
+362	days away
+363	(
+364	days ago)
+365	This week
+366	Reports filled
+367	Syncing
+368	Sync student portal
+369	Add member
+370	Upcoming
+371	-
+372	Next
+373	Things I promised and haven't done
+374	TBD
+375	Mark done:
+376	Done
+377	Postdocs, undergraduates and visiting scholars can leave the stage blank; birthdays can be added later on their page.
+378	Name
+379	Type
+380	Project
+381	Stage
+382	Leave blank
+383	Add
+384	Cancel
+385	No members yet. Click “Add member” at the top right to start, or load the demo data first to see how it looks.
+386	Load demo data
+387	Report
+388	Last meeting
+389	Handbook
+390	Actions
+391	No current members.
+392	Filed this week
+393	Latest:
+394	week
+395	No reports yet
+396	New
+397	,
+398	To-dos
+399	's stage
+400	Move to
+401	After that, reports, milestones and other records are kept.
+402	No
+403	.
+404	Restore as current
+405	Generate from template
+406	Add an item
+407	Add checklist item
+408	One-on-one meetings
+409	Only you can see this
+410	Date
+411	What was discussed
+412	What was agreed
+413	Record this meeting
+414	No meeting records yet.
+415	No date
+416	Turned into follow-up
+417	Turn into follow-up
+418	Follow-ups
+419	Things agreed in meetings. “I owe” means things you promised them and haven't done (feedback, references, funding, introductions…); these are collected on the Members page and in the meeting agenda. You can also record what they promised you.
+420	None.
+421	Make it the student's
+422	Make it mine
+423	They owe
+424	items
+425	Add, e.g. write a reference letter for them
+426	New follow-up
+427	Who owes whom
+428	Due date (optional)
+429	Skills and instrument authorization
+430	No skill list yet. First go to
+431	to add instruments, methods and safety training.
+432	Has seen it and done it under supervision; Independent
+433	Confirmed by you or a trainer to work alone; Can teach
+434	can teach others. The date is the most recent confirmation; items with a refresher interval compute the next refresher from it.
+435	authorization level
+436	confirmation date
+437	Confirmed by
+438	Refresher due:
+439	Refreshed — mark as today
+440	Annual review and development plan
+441	Once a year: review last year's goals, then set next year's goals, training, and the support you will provide. Keep only key points here; only you can see this.
+442	Start a new review
+443	No review records yet. Once started, it will appear in the reminders on the Members page
+444	days before the next review date.
+445	Next:
+446	Review date
+447	Next review
+448	Goals set last time:
+449	Delete this review
+450	Back to members
+451	Member not found.
+452	Delete member
+453	Personal info
+454	Birthday (month)
+455	Birthday (day)
+456	Only month and day are stored. The Members page reminds you
+457	days before the birthday.
+458	Joined
+459	e.g.
+460	Handbook confirmed on
+461	The date they confirmed reading the lab handbook; leave blank if not yet.
+462	Contact
+463	Notes
+464	Departure checklist
+465	Onboarding checklist
+466	No departure checklist yet.
+467	No onboarding checklist yet.
+468	Data and sample locations
+469	Handy during hand-over when they leave.
+470	Where is the data
+471	e.g. shared drive
+472	/name/raw data
+473	Where are the samples
+474	e.g. sample cabinet
+475	shelf, ID range
+476	Notebook IDs
+477	You can optionally set a due date under each milestone; if set, it appears in “Next
+478	days” on the Members page.
+479	No milestones yet.
+480	Due date (optional)
+481	Milestone due:
+482	Add a milestone, e.g. finish characterization of the third batch of samples
+483	Add milestone
+484	Student has updates
+485	No to-dos yet. Add one for them on the Meeting page, or add one here.
+486	Added by the student
+487	From
+488	's group meeting
+489	Add to-do
+490	Activated
+491	can work independently
+492	due for refresher
+493	filled
+494	Birthday
+495	Previous week
+496	Next week
+497	Back to this week
+498	Enter what they sent for this week; changes are saved automatically.
+499	What I did
+500	Where I'm stuck
+501	Plan for next week
+502	I owe
+503	Nothing outstanding
+504	Last
+505	No review yet
+506	Past reports
+507	No reports yet.
+508	Edit
+509	Blocked
+510	No report
+511	To-dos from last week's meeting not done
+512	,
+513	days
+514	(not discussed yet)
+515	Over
+516	days without a meeting
+517	To go through today
+518	Nothing needs special attention.
+519	Compiled automatically from reports, follow-ups and upcoming items (as of today).
+520	The agenda is compiled from members' reports; those who are blocked come first.
+521	No current members yet. Add some on the Members page first.
+522	Go to Members
+523	Edit report
+524	No report entered for this week yet.
+525	Meeting to-dos
+526	Assign to a member; it will appear on their personal page.
+527	Assign to
+528	To-do
+529	e.g. get the repeat experiment up to
+530	No to-dos for this week yet.
+531	Remove:
+532	Remove
+533	Meeting notes for this week
+534	Meeting notes
+535	Discussion points, decisions
+536	You decide each board's columns: papers, grants and collaborations all work.
+537	New board
+538	Name
+539	e.g. Collaborations
+540	Column names, separated by commas
+541	e.g. Talks, In progress, Wrapping up, Done
+542	Create
+543	No boards yet. Click “New board” to create one.
+544	Add card
+545	Title
+546	Owner
+547	Several people allowed
+548	Add to “
+549	”
+550	Move back
+551	Move forward
+552	Delete this board
+553	Remaining
+554	(used
+555	, of which orders logged
+556	Ends in
+557	Ended on
+558	End
+559	days left)
+560	(over)
+561	Once budget, spent and dates are filled in, the remainder is calculated here.
+562	Budget and spent use the same unit; just type them in.
+563	New grant
+564	e.g. General Program
+565	No grants yet. Click “New grant” at the top right to record start/end dates, budget and which members it funds.
+566	Funder
+567	Start date
+568	End date
+569	Budget
+570	Number
+571	Spent
+572	Logged
+573	orders
+574	Go to Orders
+575	Members funded
+576	No members yet
+577	Delete this grant
+578	Funding end dates for members
+579	Summarized from the funding links ticked above: until when each current member is funded.
+580	(until
+581	Not recorded
+582	Category
+583	Link or location
+584	Description
+585	Visible to students
+586	Only me
+587	Location:
+588	An index of the lab handbook and common resources. The files themselves live on the shared drive or your computer; this records names and locations. The handbook, and items marked “Visible to students”, appear on the student page after you click “Sync student portal”.
+589	Lab handbook
+590	Spell out how you work together, expectations, authorship rules and data management. After a member confirms reading it, record the date on their page. Current members who have confirmed:
+591	e.g. Submit a weekly report; authorship ordered by actual contribution; raw data kept on the shared drive
+592	Common resources
+593	URL, or “shared drive
+594	Description (optional)
+595	No resources yet.
+596	Uncategorized
+597	Your own projects and collaborations. Same structure as members' personal pages.
+598	Projects
+599	Collaborator:
+600	Self-led
+601	New project
+602	Project name
+603	Collaborator; leave blank if self-led
+604	No projects yet. Click “New project” on the left to start.
+605	Collaborator (leave blank if self-led)
+606	Next steps
+607	What to do next, and when
+608	Progress log
+609	Today's progress, a sentence or two
+610	Add progress entry
+611	Log
+612	No entries yet.
+613	Delete this entry
+614	Delete this project
+615	Low stock
+616	Expired
+617	days)
+618	Category
+619	Quantity
+620	Unit
+621	Low-stock threshold
+622	Location
+623	Lot no.
+624	No inventory items yet. Click “Add item” to record reagents, antibodies, where samples are stored, how much is left, and when they expire.
+625	No matching items.
+626	Export (
+627	Add item
+628	Total
+629	days or already expired
+630	. Freezer locations for samples also go under “Location”, e.g. “
+631	box”.
+632	e.g. Fetal bovine serum
+633	bottle, box, tube
+634	Alert when at or below this
+635	All
+636	Needs attention only
+637	Search inventory
+638	Search inventory: name, location, owner
+639	Mark as ordered

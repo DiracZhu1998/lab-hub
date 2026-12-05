@@ -6,7 +6,7 @@
 库存、采购、经费。整个应用跑在浏览器里，数据存成你自己电脑上的一个文件。不用注册，
 没有服务器，不收费。
 
-**打开试试：https://USERNAME.github.io/REPO/** —— 点「载入示例数据」就能逛。
+**打开试试：https://diraczhu1998.github.io/lab-hub/** —— 点「载入示例数据」就能逛。
 
 ![课题组管理](screenshot-zh.png)
 
@@ -45,9 +45,16 @@
 
 ## 可选：给学生的页面
 
-学生不需要注册账号。如果你想让他们交周报、看自己的待办，可以把附带的 Cloudflare
-Worker（`src/cloud/`）部署到你自己的免费 Cloudflare 账号上；应用只会同步很小的一部分
-数据——姓名、令牌、待办和周报，别的都不传。每个学生拿到一条私有链接，你随时可以吊销。
+学生不需要注册账号。如果你想让他们交周报、看自己的待办，把附带的 Cloudflare Worker
+部署到你自己的免费 Cloudflare 账号上就行——点一下，不用敲命令：
+
+[![Deploy to Cloudflare](https://deploy.workers.cloudflare.com/button)](https://deploy.workers.cloudflare.com/?url=https://github.com/DiracZhu1998/lab-hub/tree/main/src/cloud)
+
+Cloudflare 会把 Worker 复制成你自己 GitHub 账号下的一个仓库，自动建好存储空间，然后
+部署。完整步骤（包括 `PI_KEY` 密钥怎么处理）见 [`src/cloud/README.md`](src/cloud/README.md)。
+
+之后应用只会同步很小的一部分数据——姓名、令牌、待办和周报，别的都不传。每个学生拿到
+一条私有链接，你随时可以吊销。
 
 你的 PI 密钥作为 Cloudflare 的 **Secret**（机密变量）保存，另一份只存在你自己的浏览器里。
 它**不会**被写进数据文件，也不会进备份。

@@ -7,7 +7,7 @@ one-to-one follow-ups, skills and instrument sign-off, bookings, stock, orders a
 grants. It runs entirely in your browser and keeps its data in a file on your own
 computer. No account, no server, no subscription.
 
-**Try it: https://USERNAME.github.io/REPO/** — click *Load sample data* to look around.
+**Try it: https://diraczhu1998.github.io/lab-hub/** — click *Load sample data* to look around.
 
 ![Lab Hub](screenshot-zh.png)
 
@@ -51,10 +51,18 @@ offline, and updates itself the next time you open it online.
 ## Optional: a page for your students
 
 Students do not need an account. If you want them to file weekly reports and see
-their own to-dos, you can deploy the included Cloudflare Worker (`src/cloud/`) to
-your own free Cloudflare account; the app then syncs a deliberately small slice of
-data — names, tokens, to-dos and reports — and nothing else. Each student gets a
-private link that you can revoke at any time.
+their own to-dos, deploy the included Cloudflare Worker to your own free Cloudflare
+account — one click, no command line:
+
+[![Deploy to Cloudflare](https://deploy.workers.cloudflare.com/button)](https://deploy.workers.cloudflare.com/?url=https://github.com/DiracZhu1998/lab-hub/tree/main/src/cloud)
+
+Cloudflare copies the Worker into a repository on your own GitHub account, creates
+the storage namespace for you, and deploys it. Full instructions, including what to
+do with the `PI_KEY` secret afterwards, are in [`src/cloud/README.md`](src/cloud/README.md).
+
+The app then syncs a deliberately small slice of data — names, tokens, to-dos and
+reports — and nothing else. Each student gets a private link that you can revoke at
+any time.
 
 Your PI key is stored as a Cloudflare *Secret* and in your own browser only. It is
 never written into the data file or into backups.
